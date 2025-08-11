@@ -1,0 +1,9 @@
+.nav{
+    gap: 15px;
+}
+.footer{
+    background-color: black;
+    color: white;
+    padding: 5px;
+    font-size: 20px;
+}
